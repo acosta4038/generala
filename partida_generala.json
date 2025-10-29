@@ -1,0 +1,44 @@
+{
+  "jugadores": [
+    {
+      "nombre": "Jugador1",
+      "es_humano": true,
+      "puntajes": {},
+      "total": 0
+    },
+    {
+      "nombre": "CPU 1",
+      "es_humano": false,
+      "puntajes": {},
+      "total": 0
+    },
+    {
+      "nombre": "CPU 2",
+      "es_humano": false,
+      "puntajes": {},
+      "total": 0
+    },
+    {
+      "nombre": "CPU 3",
+      "es_humano": false,
+      "puntajes": {},
+      "total": 0
+    }
+  ],
+  "indice_actual": 0,
+  "valores_dados": [
+    5,
+    1,
+    5,
+    5,
+    1
+  ],
+  "dados_bloqueados": [
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "lanzamientos_restantes": 2
+}
